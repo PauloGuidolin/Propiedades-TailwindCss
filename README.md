@@ -4,9 +4,6 @@ En este archivo les dejo algunas de las propiedades de Tailwindcss mas important
 
 # 🌊 Tailwind CSS: The Ultimate Utility-First Guide
 
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Complete-green?style=for-the-badge)
-![Maintained](https://img.shields.io/badge/Maintained-Yes-blue?style=for-the-badge)
 
 Esta es una guía exhaustiva y visual de **Tailwind CSS**. Está diseñada para servir como documentación rápida y referencia técnica para desarrolladores que buscan construir interfaces modernas, rápidas y altamente personalizables sin salir de su HTML.
 
@@ -30,10 +27,8 @@ A diferencia de frameworks tradicionales como Bootstrap, Tailwind es un framewor
 ---
 
 #INSTALACION EN ASTRO
-<img width="300" height="156" alt="image" src="https://github.com/user-attachments/assets/49f5854c-61c3-44df-8efd-709ac7dbf07a" />
 
-<img width="300" height="136" alt="image" src="https://github.com/user-attachments/assets/a4050cab-1bbf-470a-ba0e-4c4f98ec8aa1" />
-
+<img width="1033" height="139" alt="image" src="https://github.com/user-attachments/assets/44fde5c3-246e-464b-9556-5c0cc2445341" />
 <img width="1048" height="264" alt="image" src="https://github.com/user-attachments/assets/a35c2189-b9a0-48bd-b9f1-92bf230c2ada" />
 <img width="800" height="146" alt="image" src="https://github.com/user-attachments/assets/4209b4b1-6386-4a33-8985-83469c2d8662" />
 
